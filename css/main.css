@@ -1,0 +1,407 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Roboto, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.container {
+    width: 100%;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    position: relative;
+    z-index: 10;
+    
+}
+
+header img {
+    height: 60px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3B3A63;
+    font-size: 16px;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #EF7F04;
+}
+
+.active a {
+    color: #EF7F04;
+    font-weight: bold;
+}
+
+/* Кнопки в хедере */
+.header-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-order, .btn-measure, .btn-submit {
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-color: #3B3A63;
+    color: #EF7F04;
+}
+
+.btn-outline:hover {
+    background-color: #EF7F04;
+    color: white;
+}
+
+.btn-measure {
+    background-color: #3B3A63;
+    color: white;
+    border: 2px solid #EF7F04;
+}
+
+.btn-measure:hover {
+    background-color: #d87000;
+    border-color: #d87000;
+}
+
+/* Герой секция с фоновым изображением */
+.hero {
+    position: relative;
+    padding: 80px 0;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+.hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin-right: 20px;
+    
+}
+
+.hero-info {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-top: 10px;
+     position: relative; left: 40px;
+}
+
+.hero-content h2 {
+    font-size: 28px;
+    color: #EF7F04;
+    font-weight: bold;
+    position: relative; left: 40px;
+}
+
+/* Преимущества */
+.benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.benefit-item img {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.benefit-item p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #ffffff;
+}
+
+/* Правая колонка с формой */
+.hero-form {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    backdrop-filter: blur(5px);
+}
+
+.hero-form h3 {
+    color: #EF7F04;
+    font-size: 24px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Форма */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form p {
+    margin: 0;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: all 0.3s;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #EF7F04;
+    box-shadow: 0 0 0 2px rgba(239, 127, 4, 0.2);
+}
+
+input[type="text"]::placeholder {
+    color: #999;
+}
+
+/* Чекбокс */
+.checkbox-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.4;
+}
+
+.checkbox-container input {
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.checkbox-container a {
+    color: #EF7F04;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.checkbox-container a:hover {
+    color: #d87000;
+    text-decoration: underline;
+}
+
+/* Кнопка отправки */
+.btn-submit {
+    background-color: #EF7F04;
+    color: white;
+    border: none;
+    padding: 18px;
+    font-size: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #d87000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(239, 127, 4, 0.3);
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+    .hero-info {
+        gap: 40px;
+    }
+    
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    
+    .hero-form {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    
+    nav {
+        order: 3;
+        width: 100%;
+    }
+    
+    nav ul {
+        justify-content: center;
+        margin: 0;
+    }
+    
+    .header-buttons {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-info {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .hero {
+        padding: 40px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 28px;
+    }
+    
+    .header-buttons {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .wrapper {
+        padding: 0 15px;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .hero-form {
+        padding: 25px 20px;
+    }
+    
+    .hero-content h1 {
+        font-size: 24px;
+    }
+    
+    .hero-content h2 {
+        font-size: 22px;
+    }
+    
+    .benefit-item {
+        gap: 15px;
+    }
+    
+    .benefit-item img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .benefit-item p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-buttons {
+        display: none;
+    }
+    
+    nav ul {
+        gap: 10px;
+    }
+    
+    nav a {
+        font-size: 14px;
+    }
+    
+    .hero-form h3 {
+        font-size: 20px;
+    }
+    
+    .btn-submit {
+        padding: 15px;
+        font-size: 16px;
+    }
+}
